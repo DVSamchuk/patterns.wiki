@@ -1,1 +1,3 @@
-Welcome to the patterns wiki!
+Welcome, user!
+
+See the Usage page. 
