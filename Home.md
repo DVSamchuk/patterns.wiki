@@ -1,3 +1,3 @@
 Welcome, user!
 
-See the Usage page. 
+See the [Usage](https://github.com/DVSamchuk/patterns/wiki/Usage) page. 
